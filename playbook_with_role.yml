@@ -1,0 +1,9 @@
+---
+- name: Test role with custom module
+  hosts: localhost
+  gather_facts: no
+  vars:
+    file_path: /tmp/role_created_file.txt
+    file_content: "Created by role from collection!"
+  roles:
+    - create_file

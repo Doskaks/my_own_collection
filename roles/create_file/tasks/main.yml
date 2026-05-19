@@ -1,0 +1,11 @@
+---
+- name: Create file using custom module
+  my_own_module:
+    path: "{{ file_path }}"
+    content: "{{ file_content }}"
+    mode: "{{ file_mode }}"
+  register: file_creation_result
+
+- name: Display result
+  debug:
+    var: file_creation_result
